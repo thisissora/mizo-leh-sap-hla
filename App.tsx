@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { Search, Music, Sparkles, History, Loader2, Share2, Copy, Check, ExternalLink, TrendingUp, XCircle } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { Song, SearchResult } from './types';
 import { fetchLyrics, fetchPopularSearches } from './services/geminiService';
 import { SongCard } from './components/SongCard';
@@ -330,6 +331,7 @@ const App: React.FC = () => {
             )}
         </div>
       </div>
+      <Analytics />
     </div>
   );
 };
